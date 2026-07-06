@@ -1,0 +1,1356 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aphasia Differential Diagnosis Map</title>
+<script src="https://cdn.tailwindcss.com/3.4.1"></script>
+<style>
+@import
+url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap');
+body { font-family: 'Inter', sans-serif; }
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #f1f5f9; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+</style>
+<style>/* ! tailwindcss v3.4.1 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: }.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.left-1\/2{left:50%}.left-\[25\%\]{left:25%}.left-\[75\%\]{left:75%}.top-0{top:0px}.top-3{top:0.75rem}.top-4{top:1rem}.z-30{z-index:30}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-2{margin-bottom:0.5rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.mt-1{margin-top:0.25rem}.mt-12{margin-top:3rem}.mt-2{margin-top:0.5rem}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-2{height:0.5rem}.h-3{height:0.75rem}.h-4{height:1rem}.h-6{height:1.5rem}.h-8{height:2rem}.h-\[2px\]{height:2px}.h-full{height:100%}.min-h-screen{min-height:100vh}.w-40{width:10rem}.w-6{width:1.5rem}.w-60{width:15rem}.w-64{width:16rem}.w-\[2px\]{width:2px}.w-\[50\%\]{width:50%}.w-full{width:100%}.min-w-\[800px\]{min-width:800px}.max-w-2xl{max-width:42rem}.max-w-6xl{max-width:72rem}.max-w-lg{max-width:32rem}.max-w-xl{max-width:36rem}.flex-grow{flex-grow:1}.scale-95{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-12{gap:3rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-2\.5{gap:0.625rem}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-amber-400{--tw-border-opacity:1;border-color:rgb(251 191 36 / var(--tw-border-opacity))}.border-blue-400{--tw-border-opacity:1;border-color:rgb(96 165 250 / var(--tw-border-opacity))}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208 / var(--tw-border-opacity))}.border-indigo-500{--tw-border-opacity:1;border-color:rgb(99 102 241 / var(--tw-border-opacity))}.border-rose-200{--tw-border-opacity:1;border-color:rgb(254 205 211 / var(--tw-border-opacity))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity))}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11 / var(--tw-bg-opacity))}.bg-blue-500{--tw-bg-opacity:1;background-color:rgb(59 130 246 / var(--tw-bg-opacity))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity))}.bg-indigo-600{--tw-bg-opacity:1;background-color:rgb(79 70 229 / var(--tw-bg-opacity))}.bg-rose-50{--tw-bg-opacity:1;background-color:rgb(255 241 242 / var(--tw-bg-opacity))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity))}.bg-slate-200{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity))}.bg-slate-300{--tw-bg-opacity:1;background-color:rgb(203 213 225 / var(--tw-bg-opacity))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity))}.bg-slate-900\/40{background-color:rgb(15 23 42 / 0.4)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity))}.bg-white\/20{background-color:rgb(255 255 255 / 0.2)}.p-1{padding:0.25rem}.p-2{padding:0.5rem}.p-2\.5{padding:0.625rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.p-5{padding:1.25rem}.px-1{padding-left:0.25rem;padding-right:0.25rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-8{padding-left:2rem;padding-right:2rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-4{padding-bottom:1rem}.pt-4{padding-top:1rem}.text-left{text-align:left}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.font-black{font-weight:900}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-wide{letter-spacing:0.025em}.tracking-wider{letter-spacing:0.05em}.tracking-widest{letter-spacing:0.1em}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity))}.text-emerald-500{--tw-text-opacity:1;color:rgb(16 185 129 / var(--tw-text-opacity))}.text-indigo-600{--tw-text-opacity:1;color:rgb(79 70 229 / var(--tw-text-opacity))}.text-indigo-700{--tw-text-opacity:1;color:rgb(67 56 202 / var(--tw-text-opacity))}.text-rose-500{--tw-text-opacity:1;color:rgb(244 63 94 / var(--tw-text-opacity))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity))}.text-slate-950{--tw-text-opacity:1;color:rgb(2 6 23 / var(--tw-text-opacity))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity))}.text-white\/80{color:rgb(255 255 255 / 0.8)}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-90{opacity:0.9}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-indigo-100{--tw-shadow-color:#e0e7ff;--tw-shadow:var(--tw-shadow-colored)}.shadow-slate-200{--tw-shadow-color:#e2e8f0;--tw-shadow:var(--tw-shadow-colored)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-200{transition-duration:200ms}.duration-300{transition-duration:300ms}.hover\:scale-105:hover{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:border-indigo-100:hover{--tw-border-opacity:1;border-color:rgb(224 231 255 / var(--tw-border-opacity))}.hover\:bg-slate-50:hover{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity))}.hover\:bg-slate-800:hover{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity))}.hover\:bg-white\/10:hover{background-color:rgb(255 255 255 / 0.1)}.hover\:bg-indigo-50\/50:hover{background-color:rgb(238 242 255 / 0.5)}.hover\:text-slate-900:hover{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity))}.group:hover .group-hover\:text-indigo-700{--tw-text-opacity:1;color:rgb(67 56 202 / var(--tw-text-opacity))}@media (min-width: 640px){.sm\:flex-row{flex-direction:row}}@media (min-width: 768px){.md\:p-8{padding:2rem}}</style><style>.trae-browser-inspect-overlay{position:fixed;top:0;left:0;width:100%;height:100%;z-index:999997;pointer-events:auto;background:rgba(0,0,0,0)}.trae-browser-inspect-highlight-box{position:absolute;top:0;left:0;z-index:999998;display:none}.trae-browser-inspect-highlight-tag{position:absolute;left:0px;top:0px;height:18px;padding:0 6px;box-sizing:border-box;border-radius:4px;background-color:var(--vscode-icube-colorSuccessHover, "#2FB287");color:var(--vscode-icube-colorSnow, "#fff");font-size:12px;font-weight:400;display:none;align-items:center;z-index:999999}.trae-browser-inspect-highlight-box-show{display:flex}.trae-browser-inspect-select-button.trae-browser-inspect-highlight-box-show{display:flex !important}.trae-browser-inspect-select-button{position:absolute;top:0;left:0;background-color:var(--vscode-icube--bg-bg-base-secondary, "#222427");color:var(--vscode-icube--text-text-default-active, "#F5F9FE");font-size:11px;font-weight:500;border:1px solid var(--vscode-icube--border-neutral-l1, "#E0E2F217");border-radius:6px;padding:0 8px;height:32px;display:none;align-items:center;cursor:pointer;z-index:999999;gap:4px}.trae-browser-inspect-select-button svg,.trae-browser-inspect-select-button span{z-index:1}.trae-browser-inspect-select-highlight-box{background:rgba(0,0,0,0) !important}.trae-browser-inspect-select-highlight-box .trae-browser-inspect-highlight-tag{background-color:var(--vscode-icube--status-success-active, "#1E8B56")}.trae-browser-inspect-comment-card-container{position:fixed;top:0;left:0;z-index:9999999;pointer-events:auto}.trae-browser-inspect-comment-card-container .trae-browser-inspect-comment-card{display:flex;padding-top:0px !important;align-items:center;z-index:9999999 !important;background-color:var(--vscode-icube--bg-bg-menu)}*[contenteditable]{outline:none}.trae-browser-inspect-click-effect{position:fixed;width:40px;height:40px;margin-left:-20px;margin-top:-20px;border-radius:50%;background-color:var(--vscode-icube-colorSuccessHover, #2FB287);pointer-events:none;animation:trae-browser-inspect-ripple 500ms ease-out forwards;z-index:999999}@keyframes trae-browser-inspect-ripple{0%{transform:scale(0.3);opacity:.8}100%{transform:scale(2);opacity:0}}.trae-browser-inspect-ref-box{position:absolute;border:2px solid var(--vscode-icube-colorSuccessHover, "#2FB287");pointer-events:none;z-index:999998;animation:trae-browser-inspect-fadeInOut 2s ease-in-out forwards}.trae-browser-inspect-ref-label{position:absolute;top:-14px;left:0;height:14px;padding:0 4px;box-sizing:border-box;border-radius:2px;background-color:var(--vscode-icube-colorSuccessHover, "#2FB287");color:var(--vscode-icube-colorSnow, "#fff");font-size:9px;font-weight:500;display:flex;align-items:center;white-space:nowrap;z-index:999999}@keyframes trae-browser-inspect-fadeInOut{0%{opacity:0}10%{opacity:1}90%{opacity:1}100%{opacity:0}}.trae-browser-inspect-input-highlight{position:absolute;border:2px solid var(--vscode-icube-colorSuccessHover, "#2FB287");border-radius:4px;pointer-events:none;z-index:999998;box-shadow:0 0 8px var(--vscode-icube-colorSuccessHover, "#2FB287");animation:trae-browser-inspect-input-pulse 600ms ease-out forwards}@keyframes trae-browser-inspect-input-pulse{0%{opacity:0;box-shadow:0 0 0 var(--vscode-icube-colorSuccessHover, "#2FB287")}30%{opacity:1;box-shadow:0 0 12px var(--vscode-icube-colorSuccessHover, "#2FB287")}100%{opacity:0;box-shadow:0 0 0 var(--vscode-icube-colorSuccessHover, "#2FB287")}}.trae-browser-inspect-virtual-cursor{position:fixed;width:20px;height:20px;pointer-events:none;z-index:9999999;opacity:0;transition:opacity .2s ease}.trae-browser-inspect-virtual-cursor.trae-browser-inspect-cursor-visible{opacity:1}.trae-browser-inspect-virtual-cursor.trae-browser-inspect-cursor-idle{animation:trae-browser-inspect-cursor-breathe 2s ease-in-out infinite}.trae-browser-inspect-virtual-cursor svg{width:20px;height:20px;filter:drop-shadow(0 1px 2px rgba(0, 0, 0, 0.3))}@keyframes trae-browser-inspect-cursor-breathe{0%,100%{opacity:.7}50%{opacity:1}}.trae-browser-inspect-scroll-indicator{position:fixed;display:flex;align-items:center;justify-content:center;gap:6px;padding:8px 16px;border-radius:8px;background-color:rgba(0,0,0,.7);color:#fff;font-size:13px;font-weight:500;pointer-events:none;z-index:999999;animation:trae-browser-inspect-indicator-fade 800ms ease-out forwards;backdrop-filter:blur(4px)}.trae-browser-inspect-scroll-indicator svg{width:16px;height:16px;fill:#fff}.trae-browser-inspect-scroll-indicator.trae-scroll-up{top:12px;left:50%;transform:translateX(-50%)}.trae-browser-inspect-scroll-indicator.trae-scroll-down{bottom:12px;left:50%;transform:translateX(-50%)}.trae-browser-inspect-scroll-indicator.trae-scroll-left{left:12px;top:50%;transform:translateY(-50%)}.trae-browser-inspect-scroll-indicator.trae-scroll-right{right:12px;top:50%;transform:translateY(-50%)}@keyframes trae-browser-inspect-indicator-fade{0%{opacity:0;transform:translateX(-50%) scale(0.9)}15%{opacity:1;transform:translateX(-50%) scale(1)}85%{opacity:1}100%{opacity:0}}.trae-browser-inspect-scroll-indicator.trae-scroll-left,.trae-browser-inspect-scroll-indicator.trae-scroll-right{animation-name:trae-browser-inspect-indicator-fade-y}@keyframes trae-browser-inspect-indicator-fade-y{0%{opacity:0;transform:translateY(-50%) scale(0.9)}15%{opacity:1;transform:translateY(-50%) scale(1)}85%{opacity:1}100%{opacity:0}}.trae-browser-inspect-key-badge{position:fixed;bottom:60px;left:50%;transform:translateX(-50%);padding:8px 20px;border-radius:8px;background-color:rgba(0,0,0,.8);color:#fff;font-size:18px;font-weight:600;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,monospace;pointer-events:none;z-index:999999;animation:trae-browser-inspect-key-pop 500ms ease-out forwards;backdrop-filter:blur(4px);border:1px solid hsla(0,0%,100%,.15);box-shadow:0 4px 12px rgba(0,0,0,.3);letter-spacing:1px}@keyframes trae-browser-inspect-key-pop{0%{opacity:0;transform:translateX(-50%) translateY(10px) scale(0.9)}20%{opacity:1;transform:translateX(-50%) translateY(0) scale(1)}80%{opacity:1}100%{opacity:0;transform:translateX(-50%) translateY(-10px)}}.trae-browser-inspect-step-badge{position:fixed;top:12px;left:12px;padding:6px 12px;border-radius:6px;background-color:var(--vscode-icube-colorSuccessHover, #2FB287);color:#fff;font-size:12px;font-weight:600;pointer-events:none;z-index:999999;animation:trae-browser-inspect-step-slide 600ms ease-out forwards;box-shadow:0 2px 8px rgba(47,178,135,.3);max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.trae-browser-inspect-step-badge.trae-step-old{opacity:.4;transform:translateY(0)}@keyframes trae-browser-inspect-step-slide{0%{opacity:0;transform:translateX(-20px)}20%{opacity:1;transform:translateX(0)}100%{opacity:1;transform:translateX(0)}}.trae-browser-inspect-drag-trail{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:999998}.trae-browser-inspect-drag-trail svg{width:100%;height:100%}.trae-browser-inspect-drag-trail .trae-drag-path{fill:none;stroke:var(--vscode-icube-colorSuccessHover, #2FB287);stroke-width:2;stroke-dasharray:8 4;opacity:.6;animation:trae-browser-inspect-dash 600ms linear forwards}.trae-browser-inspect-drag-trail .trae-drag-dot{fill:var(--vscode-icube-colorSuccessHover, #2FB287);filter:drop-shadow(0 0 4px rgba(47, 178, 135, 0.6))}.trae-browser-inspect-drag-trail .trae-drag-endpoint{fill:none;stroke:var(--vscode-icube-colorSuccessHover, #2FB287);stroke-width:2;opacity:.5}@keyframes trae-browser-inspect-dash{0%{stroke-dashoffset:200}100%{stroke-dashoffset:0}}.trae-browser-inspect-drag-trail.trae-drag-fade{animation:trae-browser-inspect-trail-fade 400ms ease-out forwards}@keyframes trae-browser-inspect-trail-fade{0%{opacity:1}100%{opacity:0}}</style><script type="module">(async () => {
+  try {
+    const client = await import('/@vite/client');
+    const hmr = client.createHotContext('hmr-handler/fake.js');
+    hmr.on('vite:afterUpdate', window['__ICUBE_WEBVIEW_HMR_CALLBACK_1783342961353']);
+  } catch {}
+})();</script><style>.buttonsCard-bTXa5j {
+  padding: var(--spacer-4);
+  background: none;
+  align-items: center;
+  gap: 0;
+  display: inline-flex;
+}
+
+.actionButton-opZL8g {
+  align-items: center;
+  gap: var(--spacer-4);
+  padding: var(--spacer-4) var(--spacer-8);
+  border-radius: var(--radius-4);
+  cursor: pointer;
+  transition: background-color var(--transition-fast);
+  background: none;
+  border: none;
+  display: inline-flex;
+}
+
+.actionButton-opZL8g:hover {
+  background: var(--bg-bg-overlay-l2);
+}
+
+.actionButton-opZL8g:active {
+  background: var(--bg-bg-overlay-l3);
+}
+
+.actionButton-opZL8g:focus-visible {
+  outline: 2px solid var(--status-primary-default);
+  outline-offset: 1px;
+}
+
+.icon-ObJEMt {
+  width: 16px;
+  height: 16px;
+  color: var(--icon-icon-default);
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.title-GptGAg {
+  font-family: var(--font-family-default);
+  color: var(--text-text-default);
+  white-space: nowrap;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 16px;
+}
+
+.shortcut-nbwTG4 {
+  color: var(--icon-icon-secondary);
+  flex-shrink: 0;
+  align-items: center;
+  gap: 2px;
+  display: flex;
+}
+
+.shortcutKey-EE6xrE {
+  font-family: var(--font-family-default);
+  color: var(--icon-icon-secondary);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 12px;
+}
+
+.divider-cFGVKQ {
+  box-sizing: content-box;
+  background-clip: content-box;
+  background-color: var(--border-border-neutral-l2);
+  flex-shrink: 0;
+  width: 1px;
+  height: 12px;
+  padding: 0 6px;
+}
+
+</style><style>.commentEditorCard-Un4Xaa {
+  width: 320px;
+  padding: var(--spacing-sm);
+  background: none;
+  flex-direction: column;
+  display: flex;
+}
+
+.textContainer-ZISwbW {
+  padding: var(--spacing-sm);
+  background: var(--bg-bg-overlay-l1);
+  border: 1px solid var(--border-border-neutral-l3);
+  border-radius: var(--radius-sm);
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding-right: 0;
+  display: flex;
+}
+
+.textarea-ggj4j6 {
+  padding: 0 var(--spacing-sm) 0 2px;
+  font-family: var(--font-family-default);
+  color: var(--text-text-default);
+  resize: none;
+  scrollbar-width: thin;
+  scrollbar-color: #56637726 transparent;
+  background: none;
+  border: none;
+  outline: none;
+  flex: 1;
+  max-height: 140px;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 20px;
+  overflow-y: auto;
+}
+
+.textarea-ggj4j6::-webkit-scrollbar {
+  width: 6px;
+}
+
+.textarea-ggj4j6::-webkit-scrollbar-track {
+  background: none;
+}
+
+.textarea-ggj4j6::-webkit-scrollbar-thumb {
+  background: #56637726;
+  border-radius: 3px;
+}
+
+.textarea-ggj4j6::placeholder {
+  color: var(--text-text-tertiary);
+}
+
+.actionBar-u_t8vc {
+  justify-content: flex-end;
+  align-items: center;
+  gap: var(--spacing-xs);
+  opacity: 0;
+  max-height: 0;
+  transition: max-height .2s ease-out, opacity .2s ease-out, margin-top .2s ease-out;
+  display: flex;
+  overflow: hidden;
+}
+
+.actionBarVisible-PxXsje {
+  opacity: 1;
+  max-height: 32px;
+  margin-top: var(--spacing-sm);
+}
+
+.actionBarNoExpandAnimation-FCra2J {
+  transition: opacity .2s ease-out;
+}
+
+.actionBarNoExpandAnimation-FCra2J.actionBarVisible-PxXsje {
+  max-height: 32px;
+  margin-top: var(--spacing-sm);
+}
+
+.cancelButton-Lu0me9 {
+  height: 24px;
+  padding: 0 var(--spacing-xs);
+  background: var(--bg-bg-overlay-l2);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: background-color var(--transition-fast);
+  border: none;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.cancelButton-Lu0me9:hover, .cancelButton-Lu0me9:active {
+  background: var(--bg-bg-overlay-l3);
+}
+
+.cancelButton-Lu0me9:focus-visible {
+  outline: 2px solid var(--status-primary-default);
+  outline-offset: 1px;
+}
+
+.cancelText-j1RS1q {
+  font-family: var(--font-family-default);
+  color: var(--text-text-default);
+  white-space: nowrap;
+  padding: 0 var(--spacing-xs);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 16px;
+}
+
+.submitButton-BqyEd7 {
+  height: 24px;
+  padding: 0 var(--spacing-sm);
+  background: var(--bg-bg-invert);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: background-color var(--transition-fast);
+  border: none;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.submitButton-BqyEd7:hover:not(:disabled) {
+  background: var(--bg-bg-invert-hover);
+}
+
+.submitButton-BqyEd7:active:not(:disabled) {
+  background: var(--bg-bg-invert-active);
+}
+
+.submitButton-BqyEd7:disabled {
+  background: var(--bg-bg-invert-disabled);
+  color: var(--text-text-disabled);
+  cursor: not-allowed;
+}
+
+.submitButton-BqyEd7:focus-visible {
+  outline: 2px solid var(--status-primary-default);
+  outline-offset: 1px;
+}
+
+.submitText-N58QRq {
+  font-family: var(--font-family-default);
+  color: var(--text-text-onaccent);
+  white-space: nowrap;
+  padding: 0 var(--spacing-xs);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 16px;
+}
+
+.submitButton-BqyEd7:disabled .submitText-N58QRq {
+  color: var(--text-text-disabled);
+}
+
+.submitIcon-vyKSKQ {
+  width: 12px;
+  height: 12px;
+  color: var(--icon-icon-onaccent);
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.submitButton-BqyEd7:disabled .submitIcon-vyKSKQ {
+  color: var(--text-text-disabled);
+}
+
+.limitWarning-Hocj0v {
+  align-items: center;
+  gap: var(--spacing-xs);
+  color: var(--status-warning-default);
+  user-select: none;
+  flex: 1;
+  display: flex;
+}
+
+.limitText-hBXEaq {
+  font-family: var(--font-family-default);
+  color: var(--status-warning-default);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+}
+
+</style><style>.previewCommentCardContainer-HEkpU8 {
+  border-radius: var(--radius-8);
+  background: var(--bg-bg-menu);
+  border: 1px solid var(--border-border-neutral-l1);
+  transition: width .25s cubic-bezier(.4, 0, .2, 1), height .25s cubic-bezier(.4, 0, .2, 1);
+  display: inline-block;
+  overflow: hidden;
+  box-shadow: 0 2px 6px #0003, 0 .5px #ffffff0f, inset 0 .5px #ffffff0f;
+}
+
+.previewCommentCardContent-ELaLah {
+  width: max-content;
+  position: relative;
+}
+
+.previewCommentCardFadeEnter-OMhMD9 {
+  opacity: 0;
+}
+
+.previewCommentCardFadeEnterActive-Eacuvn {
+  opacity: 1;
+  transition: opacity .2s ease-in;
+}
+
+.previewCommentCardFadeExit-ms9vgc {
+  opacity: 1;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.previewCommentCardFadeExitActive-vyQTsd {
+  opacity: 0;
+  transition: opacity .15s ease-out;
+}
+
+.previewCommentCardSuccessCard-PWnm2o {
+  white-space: nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 12px;
+  display: flex;
+}
+
+.previewCommentCardSuccessIcon-Oht9Ir {
+  width: 16px;
+  height: 16px;
+  color: var(--status-success-default);
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.previewCommentCardSuccessText-s40BWG {
+  font-family: var(--font-family-default);
+  color: var(--text-text-default);
+  user-select: none;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+}
+
+</style><style id="trae-browser-inspect-drag-styles">
+            .trae-browser-inspect-draggable {
+                cursor: grab !important;
+            }
+            .trae-browser-inspect-dragging-active {
+                cursor: grabbing !important;
+            }
+            .trae-browser-inspect-drag-ghost {
+                opacity: 0.7;
+                pointer-events: none;
+                position: fixed;
+                z-index: 999998;
+                transform: scale(0.95);
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+                transition: none;
+            }
+            .trae-browser-inspect-element-placeholder {
+                opacity: 0.3;
+            }
+        </style><style>.trae-browser-inspect-overlay{position:fixed;top:0;left:0;width:100%;height:100%;z-index:999997;pointer-events:auto;background:rgba(0,0,0,0)}.trae-browser-inspect-highlight-box{position:absolute;top:0;left:0;z-index:999998;display:none}.trae-browser-inspect-highlight-tag{position:absolute;left:0px;top:0px;height:18px;padding:0 6px;box-sizing:border-box;border-radius:4px;background-color:var(--vscode-icube-colorSuccessHover, "#2FB287");color:var(--vscode-icube-colorSnow, "#fff");font-size:12px;font-weight:400;display:none;align-items:center;z-index:999999}.trae-browser-inspect-highlight-box-show{display:flex}.trae-browser-inspect-select-button.trae-browser-inspect-highlight-box-show{display:flex !important}.trae-browser-inspect-select-button{position:absolute;top:0;left:0;background-color:var(--vscode-icube--bg-bg-base-secondary, "#222427");color:var(--vscode-icube--text-text-default-active, "#F5F9FE");font-size:11px;font-weight:500;border:1px solid var(--vscode-icube--border-neutral-l1, "#E0E2F217");border-radius:6px;padding:0 8px;height:32px;display:none;align-items:center;cursor:pointer;z-index:999999;gap:4px}.trae-browser-inspect-select-button svg,.trae-browser-inspect-select-button span{z-index:1}.trae-browser-inspect-select-highlight-box{background:rgba(0,0,0,0) !important}.trae-browser-inspect-select-highlight-box .trae-browser-inspect-highlight-tag{background-color:var(--vscode-icube--status-success-active, "#1E8B56")}.trae-browser-inspect-comment-card-container{position:fixed;top:0;left:0;z-index:9999999;pointer-events:auto}.trae-browser-inspect-comment-card-container .trae-browser-inspect-comment-card{display:flex;padding-top:0px !important;align-items:center;z-index:9999999 !important;background-color:var(--vscode-icube--bg-bg-menu)}*[contenteditable]{outline:none}.trae-browser-inspect-click-effect{position:fixed;width:40px;height:40px;margin-left:-20px;margin-top:-20px;border-radius:50%;background-color:var(--vscode-icube-colorSuccessHover, #2FB287);pointer-events:none;animation:trae-browser-inspect-ripple 500ms ease-out forwards;z-index:999999}@keyframes trae-browser-inspect-ripple{0%{transform:scale(0.3);opacity:.8}100%{transform:scale(2);opacity:0}}.trae-browser-inspect-ref-box{position:absolute;border:2px solid var(--vscode-icube-colorSuccessHover, "#2FB287");pointer-events:none;z-index:999998;animation:trae-browser-inspect-fadeInOut 2s ease-in-out forwards}.trae-browser-inspect-ref-label{position:absolute;top:-14px;left:0;height:14px;padding:0 4px;box-sizing:border-box;border-radius:2px;background-color:var(--vscode-icube-colorSuccessHover, "#2FB287");color:var(--vscode-icube-colorSnow, "#fff");font-size:9px;font-weight:500;display:flex;align-items:center;white-space:nowrap;z-index:999999}@keyframes trae-browser-inspect-fadeInOut{0%{opacity:0}10%{opacity:1}90%{opacity:1}100%{opacity:0}}.trae-browser-inspect-input-highlight{position:absolute;border:2px solid var(--vscode-icube-colorSuccessHover, "#2FB287");border-radius:4px;pointer-events:none;z-index:999998;box-shadow:0 0 8px var(--vscode-icube-colorSuccessHover, "#2FB287");animation:trae-browser-inspect-input-pulse 600ms ease-out forwards}@keyframes trae-browser-inspect-input-pulse{0%{opacity:0;box-shadow:0 0 0 var(--vscode-icube-colorSuccessHover, "#2FB287")}30%{opacity:1;box-shadow:0 0 12px var(--vscode-icube-colorSuccessHover, "#2FB287")}100%{opacity:0;box-shadow:0 0 0 var(--vscode-icube-colorSuccessHover, "#2FB287")}}.trae-browser-inspect-virtual-cursor{position:fixed;width:20px;height:20px;pointer-events:none;z-index:9999999;opacity:0;transition:opacity .2s ease}.trae-browser-inspect-virtual-cursor.trae-browser-inspect-cursor-visible{opacity:1}.trae-browser-inspect-virtual-cursor.trae-browser-inspect-cursor-idle{animation:trae-browser-inspect-cursor-breathe 2s ease-in-out infinite}.trae-browser-inspect-virtual-cursor svg{width:20px;height:20px;filter:drop-shadow(0 1px 2px rgba(0, 0, 0, 0.3))}@keyframes trae-browser-inspect-cursor-breathe{0%,100%{opacity:.7}50%{opacity:1}}.trae-browser-inspect-scroll-indicator{position:fixed;display:flex;align-items:center;justify-content:center;gap:6px;padding:8px 16px;border-radius:8px;background-color:rgba(0,0,0,.7);color:#fff;font-size:13px;font-weight:500;pointer-events:none;z-index:999999;animation:trae-browser-inspect-indicator-fade 800ms ease-out forwards;backdrop-filter:blur(4px)}.trae-browser-inspect-scroll-indicator svg{width:16px;height:16px;fill:#fff}.trae-browser-inspect-scroll-indicator.trae-scroll-up{top:12px;left:50%;transform:translateX(-50%)}.trae-browser-inspect-scroll-indicator.trae-scroll-down{bottom:12px;left:50%;transform:translateX(-50%)}.trae-browser-inspect-scroll-indicator.trae-scroll-left{left:12px;top:50%;transform:translateY(-50%)}.trae-browser-inspect-scroll-indicator.trae-scroll-right{right:12px;top:50%;transform:translateY(-50%)}@keyframes trae-browser-inspect-indicator-fade{0%{opacity:0;transform:translateX(-50%) scale(0.9)}15%{opacity:1;transform:translateX(-50%) scale(1)}85%{opacity:1}100%{opacity:0}}.trae-browser-inspect-scroll-indicator.trae-scroll-left,.trae-browser-inspect-scroll-indicator.trae-scroll-right{animation-name:trae-browser-inspect-indicator-fade-y}@keyframes trae-browser-inspect-indicator-fade-y{0%{opacity:0;transform:translateY(-50%) scale(0.9)}15%{opacity:1;transform:translateY(-50%) scale(1)}85%{opacity:1}100%{opacity:0}}.trae-browser-inspect-key-badge{position:fixed;bottom:60px;left:50%;transform:translateX(-50%);padding:8px 20px;border-radius:8px;background-color:rgba(0,0,0,.8);color:#fff;font-size:18px;font-weight:600;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,monospace;pointer-events:none;z-index:999999;animation:trae-browser-inspect-key-pop 500ms ease-out forwards;backdrop-filter:blur(4px);border:1px solid hsla(0,0%,100%,.15);box-shadow:0 4px 12px rgba(0,0,0,.3);letter-spacing:1px}@keyframes trae-browser-inspect-key-pop{0%{opacity:0;transform:translateX(-50%) translateY(10px) scale(0.9)}20%{opacity:1;transform:translateX(-50%) translateY(0) scale(1)}80%{opacity:1}100%{opacity:0;transform:translateX(-50%) translateY(-10px)}}.trae-browser-inspect-step-badge{position:fixed;top:12px;left:12px;padding:6px 12px;border-radius:6px;background-color:var(--vscode-icube-colorSuccessHover, #2FB287);color:#fff;font-size:12px;font-weight:600;pointer-events:none;z-index:999999;animation:trae-browser-inspect-step-slide 600ms ease-out forwards;box-shadow:0 2px 8px rgba(47,178,135,.3);max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.trae-browser-inspect-step-badge.trae-step-old{opacity:.4;transform:translateY(0)}@keyframes trae-browser-inspect-step-slide{0%{opacity:0;transform:translateX(-20px)}20%{opacity:1;transform:translateX(0)}100%{opacity:1;transform:translateX(0)}}.trae-browser-inspect-drag-trail{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:999998}.trae-browser-inspect-drag-trail svg{width:100%;height:100%}.trae-browser-inspect-drag-trail .trae-drag-path{fill:none;stroke:var(--vscode-icube-colorSuccessHover, #2FB287);stroke-width:2;stroke-dasharray:8 4;opacity:.6;animation:trae-browser-inspect-dash 600ms linear forwards}.trae-browser-inspect-drag-trail .trae-drag-dot{fill:var(--vscode-icube-colorSuccessHover, #2FB287);filter:drop-shadow(0 0 4px rgba(47, 178, 135, 0.6))}.trae-browser-inspect-drag-trail .trae-drag-endpoint{fill:none;stroke:var(--vscode-icube-colorSuccessHover, #2FB287);stroke-width:2;opacity:.5}@keyframes trae-browser-inspect-dash{0%{stroke-dashoffset:200}100%{stroke-dashoffset:0}}.trae-browser-inspect-drag-trail.trae-drag-fade{animation:trae-browser-inspect-trail-fade 400ms ease-out forwards}@keyframes trae-browser-inspect-trail-fade{0%{opacity:1}100%{opacity:0}}</style><script type="module">(async () => {
+  try {
+    const client = await import('/@vite/client');
+    const hmr = client.createHotContext('hmr-handler/fake.js');
+    hmr.on('vite:afterUpdate', window['__ICUBE_WEBVIEW_HMR_CALLBACK_1783342961518']);
+  } catch {}
+})();</script><style>.buttonsCard-bTXa5j {
+  padding: var(--spacer-4);
+  background: none;
+  align-items: center;
+  gap: 0;
+  display: inline-flex;
+}
+
+.actionButton-opZL8g {
+  align-items: center;
+  gap: var(--spacer-4);
+  padding: var(--spacer-4) var(--spacer-8);
+  border-radius: var(--radius-4);
+  cursor: pointer;
+  transition: background-color var(--transition-fast);
+  background: none;
+  border: none;
+  display: inline-flex;
+}
+
+.actionButton-opZL8g:hover {
+  background: var(--bg-bg-overlay-l2);
+}
+
+.actionButton-opZL8g:active {
+  background: var(--bg-bg-overlay-l3);
+}
+
+.actionButton-opZL8g:focus-visible {
+  outline: 2px solid var(--status-primary-default);
+  outline-offset: 1px;
+}
+
+.icon-ObJEMt {
+  width: 16px;
+  height: 16px;
+  color: var(--icon-icon-default);
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.title-GptGAg {
+  font-family: var(--font-family-default);
+  color: var(--text-text-default);
+  white-space: nowrap;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 16px;
+}
+
+.shortcut-nbwTG4 {
+  color: var(--icon-icon-secondary);
+  flex-shrink: 0;
+  align-items: center;
+  gap: 2px;
+  display: flex;
+}
+
+.shortcutKey-EE6xrE {
+  font-family: var(--font-family-default);
+  color: var(--icon-icon-secondary);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 12px;
+}
+
+.divider-cFGVKQ {
+  box-sizing: content-box;
+  background-clip: content-box;
+  background-color: var(--border-border-neutral-l2);
+  flex-shrink: 0;
+  width: 1px;
+  height: 12px;
+  padding: 0 6px;
+}
+
+</style><style>.commentEditorCard-Un4Xaa {
+  width: 320px;
+  padding: var(--spacing-sm);
+  background: none;
+  flex-direction: column;
+  display: flex;
+}
+
+.textContainer-ZISwbW {
+  padding: var(--spacing-sm);
+  background: var(--bg-bg-overlay-l1);
+  border: 1px solid var(--border-border-neutral-l3);
+  border-radius: var(--radius-sm);
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding-right: 0;
+  display: flex;
+}
+
+.textarea-ggj4j6 {
+  padding: 0 var(--spacing-sm) 0 2px;
+  font-family: var(--font-family-default);
+  color: var(--text-text-default);
+  resize: none;
+  scrollbar-width: thin;
+  scrollbar-color: #56637726 transparent;
+  background: none;
+  border: none;
+  outline: none;
+  flex: 1;
+  max-height: 140px;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 20px;
+  overflow-y: auto;
+}
+
+.textarea-ggj4j6::-webkit-scrollbar {
+  width: 6px;
+}
+
+.textarea-ggj4j6::-webkit-scrollbar-track {
+  background: none;
+}
+
+.textarea-ggj4j6::-webkit-scrollbar-thumb {
+  background: #56637726;
+  border-radius: 3px;
+}
+
+.textarea-ggj4j6::placeholder {
+  color: var(--text-text-tertiary);
+}
+
+.actionBar-u_t8vc {
+  justify-content: flex-end;
+  align-items: center;
+  gap: var(--spacing-xs);
+  opacity: 0;
+  max-height: 0;
+  transition: max-height .2s ease-out, opacity .2s ease-out, margin-top .2s ease-out;
+  display: flex;
+  overflow: hidden;
+}
+
+.actionBarVisible-PxXsje {
+  opacity: 1;
+  max-height: 32px;
+  margin-top: var(--spacing-sm);
+}
+
+.actionBarNoExpandAnimation-FCra2J {
+  transition: opacity .2s ease-out;
+}
+
+.actionBarNoExpandAnimation-FCra2J.actionBarVisible-PxXsje {
+  max-height: 32px;
+  margin-top: var(--spacing-sm);
+}
+
+.cancelButton-Lu0me9 {
+  height: 24px;
+  padding: 0 var(--spacing-xs);
+  background: var(--bg-bg-overlay-l2);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: background-color var(--transition-fast);
+  border: none;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.cancelButton-Lu0me9:hover, .cancelButton-Lu0me9:active {
+  background: var(--bg-bg-overlay-l3);
+}
+
+.cancelButton-Lu0me9:focus-visible {
+  outline: 2px solid var(--status-primary-default);
+  outline-offset: 1px;
+}
+
+.cancelText-j1RS1q {
+  font-family: var(--font-family-default);
+  color: var(--text-text-default);
+  white-space: nowrap;
+  padding: 0 var(--spacing-xs);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 16px;
+}
+
+.submitButton-BqyEd7 {
+  height: 24px;
+  padding: 0 var(--spacing-sm);
+  background: var(--bg-bg-invert);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: background-color var(--transition-fast);
+  border: none;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.submitButton-BqyEd7:hover:not(:disabled) {
+  background: var(--bg-bg-invert-hover);
+}
+
+.submitButton-BqyEd7:active:not(:disabled) {
+  background: var(--bg-bg-invert-active);
+}
+
+.submitButton-BqyEd7:disabled {
+  background: var(--bg-bg-invert-disabled);
+  color: var(--text-text-disabled);
+  cursor: not-allowed;
+}
+
+.submitButton-BqyEd7:focus-visible {
+  outline: 2px solid var(--status-primary-default);
+  outline-offset: 1px;
+}
+
+.submitText-N58QRq {
+  font-family: var(--font-family-default);
+  color: var(--text-text-onaccent);
+  white-space: nowrap;
+  padding: 0 var(--spacing-xs);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 16px;
+}
+
+.submitButton-BqyEd7:disabled .submitText-N58QRq {
+  color: var(--text-text-disabled);
+}
+
+.submitIcon-vyKSKQ {
+  width: 12px;
+  height: 12px;
+  color: var(--icon-icon-onaccent);
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.submitButton-BqyEd7:disabled .submitIcon-vyKSKQ {
+  color: var(--text-text-disabled);
+}
+
+.limitWarning-Hocj0v {
+  align-items: center;
+  gap: var(--spacing-xs);
+  color: var(--status-warning-default);
+  user-select: none;
+  flex: 1;
+  display: flex;
+}
+
+.limitText-hBXEaq {
+  font-family: var(--font-family-default);
+  color: var(--status-warning-default);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+}
+
+</style><style>.previewCommentCardContainer-HEkpU8 {
+  border-radius: var(--radius-8);
+  background: var(--bg-bg-menu);
+  border: 1px solid var(--border-border-neutral-l1);
+  transition: width .25s cubic-bezier(.4, 0, .2, 1), height .25s cubic-bezier(.4, 0, .2, 1);
+  display: inline-block;
+  overflow: hidden;
+  box-shadow: 0 2px 6px #0003, 0 .5px #ffffff0f, inset 0 .5px #ffffff0f;
+}
+
+.previewCommentCardContent-ELaLah {
+  width: max-content;
+  position: relative;
+}
+
+.previewCommentCardFadeEnter-OMhMD9 {
+  opacity: 0;
+}
+
+.previewCommentCardFadeEnterActive-Eacuvn {
+  opacity: 1;
+  transition: opacity .2s ease-in;
+}
+
+.previewCommentCardFadeExit-ms9vgc {
+  opacity: 1;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.previewCommentCardFadeExitActive-vyQTsd {
+  opacity: 0;
+  transition: opacity .15s ease-out;
+}
+
+.previewCommentCardSuccessCard-PWnm2o {
+  white-space: nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 12px;
+  display: flex;
+}
+
+.previewCommentCardSuccessIcon-Oht9Ir {
+  width: 16px;
+  height: 16px;
+  color: var(--status-success-default);
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.previewCommentCardSuccessText-s40BWG {
+  font-family: var(--font-family-default);
+  color: var(--text-text-default);
+  user-select: none;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+}
+
+</style></head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col antialiased">
+<header class="bg-white border-b border-slate-200 sticky top-0 z-30 shadow-sm">
+<div class="max-w-6xl mx-auto px-4 py-4 flex flex-col sm:flex-row items-center
+justify-between gap-4">
+<div class="flex items-center gap-3">
+<div class="p-2.5 bg-indigo-600 rounded-xl text-white shadow-md
+shadow-indigo-100">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663
+17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828
+9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4
+0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+</svg>
+</div>
+<div>
+<h1 class="text-xl font-bold text-slate-900 leading-tight" data-trae-ref="e4">Aphasia Diagnosis
+Guide</h1>
+<p class="text-xs text-slate-500 font-medium" data-trae-ref="e5">Interactive Boston Classification
+Mapping Tool</p>
+</div>
+</div>
+<div class="flex bg-slate-100 p-1 rounded-xl border border-slate-200">
+<button id="btn-wizard" class="px-4 py-1.5 text-xs font-bold rounded-lg transition-all bg-white text-indigo-700 shadow-sm" onclick="switchView('wizard')" data-trae-ref="e0">
+Interactive Wizard
+</button>
+<button id="btn-tree" class="px-4 py-1.5 text-xs font-bold rounded-lg transition-all text-slate-600 hover:text-slate-900" onclick="switchView('tree')" data-trae-ref="e1">
+Visual Decision Tree
+</button>
+</div>
+</div>
+</header>
+<main class="flex-grow max-w-6xl w-full mx-auto px-4 py-8">
+<section id="view-wizard" class="space-y-6">
+<div class="max-w-xl mx-auto mb-8">
+<div class="flex justify-between text-xs font-bold uppercase tracking-wider
+text-slate-400 px-1 mb-2">
+<span id="step-lbl-fluency" class="text-indigo-600 font-bold">1. Fluency</span>
+<span id="step-lbl-comprehension" class="text-slate-400">2. Comprehension</span>
+<span id="step-lbl-repetition" class="text-slate-400">3. Repetition</span>
+</div>
+<div class="h-2 bg-slate-200 rounded-full overflow-hidden">
+<div id="wizard-progress-bar" class="h-full bg-indigo-600 transition-all
+duration-300" style="width: 33.33%;"></div>
+</div>
+</div>
+<div class="max-w-2xl mx-auto bg-white rounded-3xl shadow-xl shadow-slate-200
+border border-slate-100 overflow-hidden">
+<div id="wizard-question-container" class="p-8 block">
+    <div class="flex items-center gap-2.5 mb-2">
+      <span class="text-indigo-600 font-extrabold text-xs tracking-widest uppercase">1. Speech Fluency</span>
+    </div>
+    <h3 class="text-2xl font-black text-slate-900 leading-tight" data-trae-ref="e6">Is the patient's speech fluent?</h3>
+    <p class="text-slate-500 text-sm mt-2 mb-8 leading-relaxed" data-trae-ref="e7">Analyze sentence structure, phrase length, prosody, and effort.</p>
+    <div class="space-y-4">
+    <button onclick="handleWizardSelect('fluent')" class="w-full flex flex-col items-start p-5 rounded-2xl border-2 border-slate-100 hover:border-indigo-100 hover:bg-indigo-50/50 transition-all text-left group" data-trae-ref="e2">
+      <span class="text-lg font-bold text-slate-800 group-hover:text-indigo-700 transition-colors flex items-center gap-2">Fluent</span>
+      <span class="text-xs text-slate-400 mt-1">Naturally melodic, normal pacing, phrases average 5 or more words.</span>
+    </button>
+  
+    <button onclick="handleWizardSelect('non-fluent')" class="w-full flex flex-col items-start p-5 rounded-2xl border-2 border-slate-100 hover:border-indigo-100 hover:bg-indigo-50/50 transition-all text-left group" data-trae-ref="e3">
+      <span class="text-lg font-bold text-slate-800 group-hover:text-indigo-700 transition-colors flex items-center gap-2">Non-Fluent</span>
+      <span class="text-xs text-slate-400 mt-1">Strained, hesitant output with telegraphic short phrases under 4 words.</span>
+    </button>
+  </div>
+  </div>
+<div id="wizard-result-container" class="hidden flex flex-col">
+</div>
+</div>
+</section>
+<section id="view-tree" class="hidden space-y-6">
+<div class="bg-white rounded-3xl p-6 md:p-8 shadow-xl shadow-slate-200 border
+border-slate-100">
+<div class="mb-6">
+<h2 class="text-2xl font-bold text-slate-900">Classification Tree Diagram</h2>
+<p class="text-slate-500 text-sm mt-1">Trace clinical branches directly. Click any
+terminal diagnosis node to load its explicit profile card.</p>
+</div>
+<div class="overflow-x-auto pb-4">
+<div class="min-w-[800px] space-y-6 pt-4 relative">
+<div class="flex justify-center">
+<div class="bg-indigo-600 text-white px-8 py-3.5 rounded-2xl shadow-lg
+border border-indigo-500 font-extrabold text-center tracking-wide w-64">
+Language Disturbance (Aphasia)
+</div>
+</div>
+<div class="h-8 flex justify-center relative">
+<div class="absolute w-[50%] h-[2px] bg-slate-300 top-4"></div>
+<div class="absolute w-[2px] h-8 bg-slate-300 left-1/2 top-0"></div>
+<div class="absolute w-[2px] h-4 bg-slate-300 left-[25%] top-4"></div>
+<div class="absolute w-[2px] h-4 bg-slate-300 left-[75%] top-4"></div>
+</div>
+<div class="grid grid-cols-2 gap-12">
+<div class="space-y-4">
+<div class="flex justify-center">
+<div class="bg-amber-500 text-white px-6 py-3 rounded-xl shadow-md
+font-bold text-center w-60 border border-amber-400">
+Non-Fluent <span class="block text-xs font-normal
+opacity-90">Sparse, effortful, &lt;4-word phrases</span>
+</div>
+</div>
+<div class="h-6 flex justify-center relative">
+<div class="absolute w-[50%] h-[2px] bg-slate-200 top-3"></div>
+<div class="absolute w-[2px] h-6 bg-slate-200 left-1/2 top-0"></div>
+<div class="absolute w-[2px] h-3 bg-slate-200 left-[25%] top-3"></div>
+<div class="absolute w-[2px] h-3 bg-slate-200 left-[75%] top-3"></div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-4">
+<div class="flex justify-center">
+<div class="bg-rose-50 px-4 py-2.5 rounded-lg border-2
+border-rose-200 text-center w-40">
+<span class="block text-xs font-bold text-rose-500">Auditory
+Comp.</span>
+<span class="text-sm font-extrabold text-slate-800">Poor</span>
+</div>
+</div>
+<div class="h-6 flex justify-center relative">
+<div class="absolute w-[50%] h-[2px] bg-slate-200 top-3"></div>
+<div class="absolute w-[2px] h-6 bg-slate-200 left-1/2 top-0"></div>
+</div>
+<div class="grid grid-cols-2 gap-2">
+<button onclick="showQuickModal('global')" class="bg-white
+hover:bg-slate-50 p-2 border border-slate-200 rounded-lg text-center shadow-sm transition-all
+hover:scale-105">
+<span class="block text-[10px] font-bold text-slate-400">Rep:
+Poor</span>
+<span class="text-xs font-bold text-slate-950 block
+truncate">Global</span>
+</button>
+<button onclick="showQuickModal('mixed_trans')" class="bg-white
+hover:bg-slate-50 p-2 border border-slate-200 rounded-lg text-center shadow-sm transition-all
+hover:scale-105">
+<span class="block text-[10px] font-bold text-slate-400">Rep:
+Good</span>
+<span class="text-xs font-bold text-slate-950 block
+truncate">Mixed Trans.</span>
+</button>
+</div>
+</div>
+<div class="space-y-4">
+<div class="flex justify-center">
+<div class="bg-emerald-50 px-4 py-2.5 rounded-lg border-2
+border-emerald-200 text-center w-40">
+<span class="block text-xs font-bold text-emerald-500">Auditory
+Comp.</span>
+<span class="text-sm font-extrabold
+text-slate-800">Good</span>
+</div>
+</div>
+<div class="h-6 flex justify-center relative">
+<div class="absolute w-[50%] h-[2px] bg-slate-200 top-3"></div>
+<div class="absolute w-[2px] h-6 bg-slate-200 left-1/2 top-0"></div>
+</div>
+<div class="grid grid-cols-2 gap-2">
+<button onclick="showQuickModal('broca')" class="bg-white
+hover:bg-slate-50 p-2 border border-slate-200 rounded-lg text-center shadow-sm transition-all
+hover:scale-105">
+<span class="block text-[10px] font-bold text-slate-400">Rep:
+Poor</span>
+<span class="text-xs font-bold text-slate-950 block
+truncate">Broca's</span>
+</button>
+<button onclick="showQuickModal('tmot')" class="bg-white
+hover:bg-slate-50 p-2 border border-slate-200 rounded-lg text-center shadow-sm transition-all
+hover:scale-105">
+<span class="block text-[10px] font-bold text-slate-400">Rep:
+Good</span>
+<span class="text-xs font-bold text-slate-950 block
+truncate">Trans. Motor</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="space-y-4">
+<div class="flex justify-center">
+<div class="bg-blue-500 text-white px-6 py-3 rounded-xl shadow-md
+font-bold text-center w-60 border border-blue-400">
+Fluent <span class="block text-xs font-normal opacity-90">Normal
+flow, prosody, and speed</span>
+</div>
+</div>
+<div class="h-6 flex justify-center relative">
+<div class="absolute w-[50%] h-[2px] bg-slate-200 top-3"></div>
+<div class="absolute w-[2px] h-6 bg-slate-200 left-1/2 top-0"></div>
+<div class="absolute w-[2px] h-3 bg-slate-200 left-[25%] top-3"></div>
+<div class="absolute w-[2px] h-3 bg-slate-200 left-[75%] top-3"></div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-4">
+<div class="flex justify-center">
+<div class="bg-rose-50 px-4 py-2.5 rounded-lg border-2
+border-rose-200 text-center w-40">
+<span class="block text-xs font-bold text-rose-500">Auditory
+Comp.</span>
+<span class="text-sm font-extrabold text-slate-800">Poor</span>
+</div>
+</div>
+<div class="h-6 flex justify-center relative">
+<div class="absolute w-[50%] h-[2px] bg-slate-200 top-3"></div>
+<div class="absolute w-[2px] h-6 bg-slate-200 left-1/2 top-0"></div>
+</div>
+<div class="grid grid-cols-2 gap-2">
+<button onclick="showQuickModal('wernicke')" class="bg-white
+hover:bg-slate-50 p-2 border border-slate-200 rounded-lg text-center shadow-sm transition-all
+hover:scale-105">
+<span class="block text-[10px] font-bold text-slate-400">Rep:
+Poor</span>
+<span class="text-xs font-bold text-slate-950 block
+truncate">Wernicke's</span>
+</button>
+<button onclick="showQuickModal('tsen')" class="bg-white
+hover:bg-slate-50 p-2 border border-slate-200 rounded-lg text-center shadow-sm transition-all
+hover:scale-105">
+<span class="block text-[10px] font-bold text-slate-400">Rep:
+Good</span>
+<span class="text-xs font-bold text-slate-950 block
+truncate">Trans. Sensory</span>
+</button>
+</div>
+</div>
+<div class="space-y-4">
+<div class="flex justify-center">
+<div class="bg-emerald-50 px-4 py-2.5 rounded-lg border-2
+border-emerald-200 text-center w-40">
+<span class="block text-xs font-bold text-emerald-500">Auditory
+Comp.</span>
+<span class="text-sm font-extrabold
+text-slate-800">Good</span>
+</div>
+</div>
+<div class="h-6 flex justify-center relative">
+<div class="absolute w-[50%] h-[2px] bg-slate-200 top-3"></div>
+<div class="absolute w-[2px] h-6 bg-slate-200 left-1/2 top-0"></div>
+</div>
+<div class="grid grid-cols-2 gap-2">
+<button onclick="showQuickModal('conduction')" class="bg-white
+hover:bg-slate-50 p-2 border border-slate-200 rounded-lg text-center shadow-sm transition-all
+hover:scale-105">
+<span class="block text-[10px] font-bold text-slate-400">Rep:
+Poor</span>
+<span class="text-xs font-bold text-slate-950 block
+truncate">Conduction</span>
+</button>
+<button onclick="showQuickModal('anomic')" class="bg-white
+hover:bg-slate-50 p-2 border border-slate-200 rounded-lg text-center shadow-sm transition-all
+hover:scale-105">
+<span class="block text-[10px] font-bold text-slate-400">Rep:
+Good</span>
+<span class="text-xs font-bold text-slate-950 block
+truncate">Anomic</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<div id="quick-modal" class="hidden fixed inset-0 z-50 bg-slate-900/40 backdrop-blur-sm flex
+items-center justify-center p-4">
+<div class="bg-white w-full max-w-lg rounded-3xl overflow-hidden shadow-2xl border
+border-slate-100 transform scale-95 transition-transform duration-200">
+<div id="modal-header" class="p-6 text-white flex justify-between items-start">
+<div>
+<span id="modal-category" class="text-xs uppercase tracking-wider font-bold px-2
+py-0.5 bg-white/20 rounded">Diagnostic Profile</span>
+<h3 id="modal-title" class="text-2xl font-extrabold mt-1">Diagnosis</h3>
+</div>
+<button onclick="closeQuickModal()" class="text-white/80 hover:text-white p-1
+rounded-full hover:bg-white/10">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12
+12"></path></svg>
+</button>
+</div>
+<div class="p-6 space-y-6">
+<div>
+<h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Clinical
+Presentation</h4>
+<p id="modal-summary" class="text-slate-700 text-sm leading-relaxed bg-slate-50
+p-3.5 rounded-xl border border-slate-100 font-medium"></p>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-slate-50 p-4 rounded-xl border border-slate-100">
+<h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider
+mb-1">Anatomical Focus</h4>
+<p id="modal-location" class="text-slate-800 font-semibold text-xs
+leading-relaxed mt-1"></p>
+</div>
+<div class="bg-slate-50 p-4 rounded-xl border border-slate-100">
+<h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-1">Key
+Pearl</h4>
+<p id="modal-pearl" class="text-slate-600 text-[11px] leading-relaxed mt-1"></p>
+</div>
+</div>
+<button onclick="closeQuickModal()" class="w-full py-3 bg-slate-900
+hover:bg-slate-800 text-white font-bold text-sm rounded-xl transition-colors">
+Close Details
+</button>
+</div>
+</div>
+</div>
+<footer class="bg-white border-t border-slate-200 mt-12 py-6 text-center text-xs text-slate-400
+font-medium">
+<div class="max-w-6xl mx-auto px-4">
+Aphasia Classification Tool • Boston Diagnostic Aphasia Examination (BDAE) System
+</div>
+</footer>
+<script>
+let currentStepId = 'fluency';
+let wizardSelections = {};
+
+const clinicalData = {
+  global: {
+    title: "Global Aphasia",
+    category: "Non-Fluent",
+    colorClass: "bg-amber-600",
+    location: "Large anterior and posterior perisylvian zone (MCA territory trunk occlusion).",
+    summary: "Massive, severe impairment across all diagnostic language modalities (receptive and expressive).",
+    pearl: "Patient typically presents with profound loss, though may still occasionally react to vocal melodies or emotional tone."
+  },
+  mixed_trans: {
+    title: "Mixed Transcortical Aphasia",
+    category: "Non-Fluent",
+    colorClass: "bg-amber-600",
+    location: "Combined frontal, temporal, and parietal border zones (watershed arterial areas).",
+    summary: "Severe expressive and receptive dysfunction, but with a distinct and remarkable sparing of repetition.",
+    pearl: "Characterized heavily by echolalia. Spares the central perisylvian language core."
+  },
+  broca: {
+    title: "Broca's Aphasia",
+    category: "Non-Fluent",
+    colorClass: "bg-amber-600",
+    location: "Posterior inferior frontal gyrus (Brodmann Areas 44 & 45).",
+    summary: "Grammatically sparse, halting, and effortful output. Intact comprehension often yields high patient frustration.",
+    pearl: "Frequently accompanied by right-sided hemiparesis. Speech structure is distinctively telegraphic."
+  },
+  tmot: {
+    title: "Transcortical Motor Aphasia",
+    category: "Non-Fluent",
+    colorClass: "bg-amber-600",
+    location: "Anterior or superior to Broca's area, often involving the supplementary motor area.",
+    summary: "Difficulty initiating spontaneous expression, though direct phrase repetition remains intact.",
+    pearl: "Patients can often be prompted to speak by physical gestures or semantic hints, unlike classic Broca's aphasia."
+  },
+  wernicke: {
+    title: "Wernicke's Aphasia",
+    category: "Fluent",
+    colorClass: "bg-blue-600",
+    location: "Posterior superior temporal gyrus (Brodmann Area 22).",
+    summary: "Rapid, effortless speech lacking semantic substance, paired with profoundly impaired comprehension.",
+    pearl: "Often presents with anosognosia, where the patient is unaware their verbal output is nonsensical."
+  },
+  tsen: {
+    title: "Transcortical Sensory Aphasia",
+    category: "Fluent",
+    colorClass: "bg-blue-600",
+    location: "Temporal-parietal-occipital watershed area while sparing the primary Wernicke region.",
+    summary: "Fluent, paraphasic speech paired with preserved phrase repetition.",
+    pearl: "Patients can repeat complex structures cleanly without understanding the underlying meaning."
+  },
+  conduction: {
+    title: "Conduction Aphasia",
+    category: "Fluent",
+    colorClass: "bg-blue-600",
+    location: "Arcuate fasciculus pathway or superior temporal/supramarginal cortex connections.",
+    summary: "Fluent expression and good auditory comprehension, but a marked inability to repeat phrases.",
+    pearl: "Attempts at repetition often trigger phonemic paraphasias as patients try to self-correct sound errors."
+  },
+  anomic: {
+    title: "Anomic Aphasia",
+    category: "Fluent",
+    colorClass: "bg-blue-600",
+    location: "Variable regions, frequently the angular gyrus or middle temporal structures.",
+    summary: "Normal sentence structure and comprehension with a primary deficit in word retrieval.",
+    pearl: "Frequent pauses for naming lead to vague circumlocutions such as 'thing'."
+  }
+};
+
+const wizardFlow = {
+  fluency: {
+    title: "1. Speech Fluency",
+    question: "Is the patient's speech fluent?",
+    desc: "Analyze sentence structure, phrase length, prosody, and effort.",
+    options: [
+      { id: 'fluent', label: "Fluent", detail: "Naturally melodic, normal pacing, phrases average 5 or more words." },
+      { id: 'non-fluent', label: "Non-Fluent", detail: "Strained, hesitant output with telegraphic short phrases under 4 words." }
+    ],
+    next: 'comprehension'
+  },
+  comprehension: {
+    title: "2. Auditory Comprehension",
+    question: "Is auditory comprehension functional?",
+    desc: "Check whether the patient can process questions and follow simple commands reliably.",
+    options: [
+      { id: 'good-comp', label: "Good / Intact", detail: "Successfully processes instructions and tracks conversation well." },
+      { id: 'poor-comp', label: "Poor / Impaired", detail: "Struggles significantly with basic requests and appears lost." }
+    ],
+    next: 'repetition'
+  },
+  repetition: {
+    title: "3. Sentence Repetition",
+    question: "Is repetition functional?",
+    desc: "Test whether the patient can repeat short phrases verbatim, such as 'No ifs, ands, or buts'.",
+    options: [
+      { id: 'good-rep', label: "Good / Intact", detail: "Replicates phrase targets cleanly without structural dropouts." },
+      { id: 'poor-rep', label: "Poor / Impaired", detail: "Fails to reproduce targeted word configurations accurately." }
+    ],
+    next: 'result'
+  }
+};
+
+const buttonClassActive = "px-4 py-1.5 text-xs font-bold rounded-lg transition-all bg-white text-indigo-700 shadow-sm";
+const buttonClassInactive = "px-4 py-1.5 text-xs font-bold rounded-lg transition-all text-slate-600 hover:text-slate-900";
+
+function switchView(view) {
+  const btnWizard = document.getElementById('btn-wizard');
+  const btnTree = document.getElementById('btn-tree');
+  const viewWizard = document.getElementById('view-wizard');
+  const viewTree = document.getElementById('view-tree');
+
+  if (view === 'wizard') {
+    btnWizard.className = buttonClassActive;
+    btnTree.className = buttonClassInactive;
+    viewWizard.classList.remove('hidden');
+    viewTree.classList.add('hidden');
+  } else {
+    btnTree.className = buttonClassActive;
+    btnWizard.className = buttonClassInactive;
+    viewTree.classList.remove('hidden');
+    viewWizard.classList.add('hidden');
+  }
+}
+
+function updateProgress() {
+  const bar = document.getElementById('wizard-progress-bar');
+  const lblFluency = document.getElementById('step-lbl-fluency');
+  const lblComp = document.getElementById('step-lbl-comprehension');
+  const lblRep = document.getElementById('step-lbl-repetition');
+
+  lblFluency.className = "text-slate-400";
+  lblComp.className = "text-slate-400";
+  lblRep.className = "text-slate-400";
+
+  if (currentStepId === 'fluency') {
+    bar.style.width = "33.33%";
+    lblFluency.className = "text-indigo-600 font-bold";
+  } else if (currentStepId === 'comprehension') {
+    bar.style.width = "66.66%";
+    lblComp.className = "text-indigo-600 font-bold";
+  } else if (currentStepId === 'repetition') {
+    bar.style.width = "100%";
+    lblRep.className = "text-indigo-600 font-bold";
+  }
+}
+
+function handleWizardSelect(choiceId) {
+  wizardSelections[currentStepId] = choiceId;
+  const step = wizardFlow[currentStepId];
+
+  if (step.next === 'result') {
+    showResult();
+    return;
+  }
+
+  currentStepId = step.next;
+  renderWizardStep();
+}
+
+function restartWizard() {
+  wizardSelections = {};
+  currentStepId = 'fluency';
+  document.getElementById('wizard-question-container').style.display = 'block';
+  document.getElementById('wizard-result-container').style.display = 'none';
+  renderWizardStep();
+}
+
+function renderWizardStep() {
+  updateProgress();
+  const step = wizardFlow[currentStepId];
+  const container = document.getElementById('wizard-question-container');
+
+  const optionsHtml = step.options.map((opt) => `
+    <button
+      onclick="handleWizardSelect('${opt.id}')"
+      class="w-full flex flex-col items-start p-5 rounded-2xl border-2 border-slate-100 hover:border-indigo-100 hover:bg-indigo-50/50 transition-all text-left group"
+    >
+      <span class="text-lg font-bold text-slate-800 group-hover:text-indigo-700 transition-colors flex items-center gap-2">${opt.label}</span>
+      <span class="text-xs text-slate-400 mt-1">${opt.detail}</span>
+    </button>
+  `).join('');
+
+  container.innerHTML = `
+    <div class="flex items-center gap-2.5 mb-2">
+      <span class="text-indigo-600 font-extrabold text-xs tracking-widest uppercase">${step.title}</span>
+    </div>
+    <h3 class="text-2xl font-black text-slate-900 leading-tight">${step.question}</h3>
+    <p class="text-slate-500 text-sm mt-2 mb-8 leading-relaxed">${step.desc}</p>
+    <div class="space-y-4">${optionsHtml}</div>
+  `;
+}
+
+function resolveResultKey() {
+  if (wizardSelections.fluency === 'non-fluent') {
+    if (wizardSelections.comprehension === 'poor-comp') {
+      return wizardSelections.repetition === 'poor-rep' ? 'global' : 'mixed_trans';
+    }
+    return wizardSelections.repetition === 'poor-rep' ? 'broca' : 'tmot';
+  }
+
+  if (wizardSelections.comprehension === 'poor-comp') {
+    return wizardSelections.repetition === 'poor-rep' ? 'wernicke' : 'tsen';
+  }
+
+  return wizardSelections.repetition === 'poor-rep' ? 'conduction' : 'anomic';
+}
+
+function selectionBadge(label, value) {
+  return `
+    <div class="bg-slate-100 border border-slate-200 rounded-lg px-3 py-1.5 flex items-center gap-1.5 shrink-0">
+      <span class="text-[10px] font-bold text-slate-400 uppercase">${label}</span>
+      <span class="text-xs font-bold text-slate-700 capitalize">${value}</span>
+    </div>
+  `;
+}
+
+function tableRow(name, fluency, comp, rep, active) {
+  const rowClass = active ? 'bg-indigo-100/60 font-bold text-indigo-950' : 'text-slate-600';
+  return `
+    <div class="grid grid-cols-4 gap-2 p-1 px-2 rounded ${rowClass}">
+      <span>${name}</span>
+      <span class="text-center">${fluency}</span>
+      <span class="text-center">${comp}</span>
+      <span class="text-center">${rep}</span>
+    </div>
+  `;
+}
+
+function showResult() {
+  const resultKey = resolveResultKey();
+  const data = clinicalData[resultKey];
+  const qContainer = document.getElementById('wizard-question-container');
+  const rContainer = document.getElementById('wizard-result-container');
+
+  qContainer.style.display = 'none';
+  rContainer.style.display = 'block';
+  rContainer.innerHTML = `
+    <div class="p-8 ${data.colorClass} text-white relative">
+      <div class="flex justify-between items-start mb-4">
+        <span class="text-[10px] uppercase tracking-widest font-extrabold bg-white/20 px-2.5 py-1 rounded-full backdrop-blur-sm">
+          Result Diagnostic Match
+        </span>
+        <button onclick="restartWizard()" class="p-2 hover:bg-white/10 rounded-full transition-colors" aria-label="Restart wizard">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 1121.21 8H17" />
+          </svg>
+        </button>
+      </div>
+      <h2 class="text-4xl font-black tracking-tight">${data.title}</h2>
+      <p class="text-white/80 font-medium text-sm mt-3 leading-relaxed">${data.summary}</p>
+    </div>
+    <div class="p-8 space-y-6">
+      <div class="flex flex-wrap items-center gap-2 pb-1">
+        ${selectionBadge('Fluency:', wizardSelections.fluency)}
+        ${selectionBadge('Comp:', wizardSelections.comprehension.replace('-comp', ''))}
+        ${selectionBadge('Repetition:', wizardSelections.repetition.replace('-rep', ''))}
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="bg-slate-50 p-4 rounded-xl border border-slate-100">
+          <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-1">Neuroanatomy Focus</h4>
+          <p class="text-slate-800 font-semibold text-xs leading-relaxed mt-1">${data.location}</p>
+        </div>
+        <div class="bg-slate-50 p-4 rounded-xl border border-slate-100">
+          <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-1">Diagnostic Pearl</h4>
+          <p class="text-slate-600 text-[11px] leading-relaxed mt-1">${data.pearl}</p>
+        </div>
+      </div>
+      <div class="border border-slate-100 rounded-2xl p-4 bg-slate-50/50 text-xs">
+        <div class="grid grid-cols-4 gap-2 font-bold text-[10px] text-slate-400 uppercase pb-1 px-2 border-b border-slate-100 mb-1">
+          <span>Aphasia</span>
+          <span class="text-center">Fluency</span>
+          <span class="text-center">Comp</span>
+          <span class="text-center">Rep</span>
+        </div>
+        ${tableRow('Global', '-', '-', '-', resultKey === 'global')}
+        ${tableRow("Broca's", '-', '+', '-', resultKey === 'broca')}
+        ${tableRow('Wernicke', '+', '-', '-', resultKey === 'wernicke')}
+        ${tableRow('Anomic', '+', '+', '+', resultKey === 'anomic')}
+      </div>
+      <button onclick="restartWizard()" class="w-full py-3.5 bg-slate-900 hover:bg-slate-800 text-white font-bold rounded-xl transition-all shadow-md">
+        Reset and Restart Wizard
+      </button>
+    </div>
+  `;
+}
+
+function showQuickModal(diagnosisId) {
+  const data = clinicalData[diagnosisId];
+  const modal = document.getElementById('quick-modal');
+  const modalCard = modal.firstElementChild;
+  const header = document.getElementById('modal-header');
+
+  document.getElementById('modal-title').textContent = data.title;
+  document.getElementById('modal-category').textContent = data.category;
+  document.getElementById('modal-summary').textContent = data.summary;
+  document.getElementById('modal-location').textContent = data.location;
+  document.getElementById('modal-pearl').textContent = data.pearl;
+
+  header.className = `p-6 text-white flex justify-between items-start ${data.colorClass}`;
+  modal.classList.remove('hidden');
+
+  setTimeout(() => {
+    modalCard.classList.remove('scale-95');
+    modalCard.classList.add('scale-100');
+  }, 10);
+}
+
+function closeQuickModal() {
+  const modal = document.getElementById('quick-modal');
+  const modalCard = modal.firstElementChild;
+  modalCard.classList.remove('scale-100');
+  modalCard.classList.add('scale-95');
+
+  setTimeout(() => {
+    modal.classList.add('hidden');
+  }, 100);
+}
+
+document.getElementById('quick-modal').addEventListener('click', function (e) {
+  if (e.target === this) {
+    closeQuickModal();
+  }
+});
+
+window.addEventListener('load', () => {
+  switchView('wizard');
+  renderWizardStep();
+});
+</script>
+
+
+<div><div class="trae-browser-inspect-highlight-tag"></div><div class="trae-browser-inspect-highlight-tag"></div><div class="trae-browser-inspect-highlight-box"></div><div class="trae-browser-inspect-highlight-box trae-browser-inspect-select-highlight-box" style="cursor: grab; pointer-events: auto;"></div><div class="trae-browser-inspect-overlay" style="display: none;"></div><div class="trae-browser-inspect-comment-card-container"></div><div class="trae-browser-inspect-drop-indicator" style="position: fixed; pointer-events: none; z-index: 999999; display: none; background: linear-gradient(90deg, rgb(0, 102, 255), rgb(0, 170, 255)); box-shadow: rgba(0, 102, 255, 0.4) 0px 0px 4px 1px, rgba(0, 102, 255, 0.3) 0px 0px 8px 2px, rgba(0, 102, 255, 0.2) 0px 0px 12px 3px; transition: transform 0.15s, width 0.15s, height 0.15s;"></div></div><div class="trae-browser-inspect-text-selection-container"><div class="trae-browser-inspect-comment-card-container"></div></div><div class="trae-browser-inspect-operation"></div></body></html>
